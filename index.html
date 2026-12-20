@@ -11,27 +11,46 @@
     />
     <meta name="author" content="PT Syukur Bersaudara" />
     <meta name="robots" content="index, follow" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="canonical" href="https://syukurbersaudara.id/" />
 
+    <!-- Ikon situs (tab browser, bookmark, home screen) -->
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Open Graph: dipakai WhatsApp, Facebook, LinkedIn, Telegram untuk preview link.
+         Crawler WhatsApp tidak menerima path relatif, jadi og:image & og:url wajib URL absolut. -->
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="id_ID" />
     <meta property="og:site_name" content="PT Syukur Bersaudara" />
+    <meta property="og:url" content="https://syukurbersaudara.id/" />
     <meta property="og:title" content="PT Syukur Bersaudara — Galangan Kapal &amp; Shipyard Samarinda" />
     <meta
       property="og:description"
       content="Membangun armada, menjaga kepercayaan di laut Nusantara. Galangan kapal & shipyard di Samarinda sejak 2002."
     />
-    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:image" content="https://syukurbersaudara.id/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://syukurbersaudara.id/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="PT Syukur Bersaudara — Galangan Kapal &amp; Shipyard Samarinda sejak 2002"
+    />
+
+    <!-- Twitter/X card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="PT Syukur Bersaudara — Galangan Kapal &amp; Shipyard Samarinda" />
     <meta
       name="twitter:description"
       content="Galangan kapal & shipyard di Samarinda sejak 2002: pembangunan, reparasi, docking, dan konversi kapal serta barge."
     />
-    <meta name="twitter:image" content="/og-image.jpg" />
+    <meta name="twitter:image" content="https://syukurbersaudara.id/og-image.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="PT Syukur Bersaudara — Galangan Kapal &amp; Shipyard Samarinda sejak 2002"
+    />
 
     <link rel="preload" as="image" href="/images/hero.webp" fetchpriority="high" />
     <link rel="preload" as="image" href="/logo-sb.png" />
@@ -42,9 +61,11 @@
         "@type": "Organization",
         "name": "PT Syukur Bersaudara",
         "alternateName": "Syukur Bersaudara Shipyard",
+        "url": "https://syukurbersaudara.id/",
         "foundingDate": "2002",
         "description": "Perusahaan industri perkapalan yang bergerak di bidang pembangunan, perbaikan, konversi, dan docking kapal serta barge di Samarinda, Kalimantan Timur.",
-        "logo": "/icon-512.png",
+        "logo": "https://syukurbersaudara.id/icon-512.png",
+        "image": "https://syukurbersaudara.id/og-image.jpg",
         "telephone": "+62-541-742632",
         "parentOrganization": { "@type": "Organization", "name": "PT Bunga Teratai Group" },
         "location": [

@@ -93,7 +93,8 @@ Catatan sebelum go-live:
 - Section mutu tidak menampilkan sertifikat apa pun; panel kanan berisi "Komitmen Mutu" (BKI & KSOP) agar tidak menyesatkan.
 - Peta jaringan bersifat ilustratif dan di-zoom ke wilayah Indonesia: Samarinda sebagai hub, pasar domestik, dan kesiapan melayani pasar internasional. Panel Fokus Pasar & Mitra tampil di kanan peta pada layar lebar dan di bawah peta pada layar kecil.
 - Foto adalah ilustrasi stok; ganti dengan foto asli perusahaan bila tersedia.
-- Belum ada canonical/URL domain final di `index.html`—tambahkan setelah domain ditentukan.
+- Domain final: `https://syukurbersaudara.id/`. URL absolut domain ini dipakai di `index.html` (`canonical`, `og:url`, `og:image`, `twitter:image`, JSON-LD), `public/robots.txt`, dan `public/sitemap.xml`. Jika domain berubah, ganti di keempat tempat itu.
+- Metadata Open Graph (`og:image: https://syukurbersaudara.id/og-image.jpg`, 1200×630, ~184 KB) dipakai WhatsApp untuk menampilkan banner preview saat link di-share. WhatsApp tidak memakai favicon untuk preview link dan tidak menerima path relatif. Jika preview lama masih ter-cache, tambahkan query unik saat share (mis. `https://syukurbersaudara.id/?v=2`) atau ubah URL `og:image` menjadi `.../og-image.jpg?v=2`.
 
 ## Deploy
 
