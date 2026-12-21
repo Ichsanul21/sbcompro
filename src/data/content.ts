@@ -7,13 +7,13 @@ export const company = {
   tagline: 'Membangun armada, menjaga kepercayaan di laut Nusantara.',
   heroDescription:
     'Kami melayani pembangunan kapal baru, reparasi, docking, dan konversi kapal serta barge untuk kebutuhan maritim domestik maupun internasional.',
-  phoneDisplay: '(0541) 742632',
-  phoneHref: 'tel:+62541742632',
+  phoneDisplay: '+62 811-5524-456',
+  phoneHref: 'tel:+628115524456',
   officeAddress:
-    'Jl. Mulawarman No. 10–35, Pelabuhan, Kec. Samarinda Kota, Samarinda, Kalimantan Timur 75242',
-  officeShort: 'Jl. Mulawarman No. 10–35, Samarinda',
+    'Jl. Mulawarman No. 23, Pelabuhan, Kec. Samarinda Kota, Samarinda, Kalimantan Timur 75242',
+  officeShort: 'Jl. Mulawarman No. 23, Samarinda',
   shipyardAddress:
-    'Jl. Olah Bebaya, Pulau Atas, Kec. Sambutan, Kota Samarinda, Kalimantan Timur 75251',
+    'Jl. Olah Bebaya, Kel. Pulau Atas, Kec. Sambutan, Kota Samarinda, Kalimantan Timur 75251',
   mapsOffice:
     'https://www.google.com/maps/place/PT.+Syukur+Bersaudara/@-0.5028313,117.0824076,13z/data=!4m10!1m2!2m1!1ssyukur+bersaudara!3m6!1s0x2df67f2d78b2d207:0xb69a112b4b299bff!8m2!3d-0.5028313!4d117.1524454!15sChFzeXVrdXIgYmVyc2F1ZGFyYZIBEGNvcnBvcmF0ZV9vZmZpY2XgAQA!16s%2Fg%2F11g_zd7ym8?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D',
   mapsShipyard:
@@ -65,7 +65,7 @@ export const missions = [
 export const overview = {
   intro: [
     'PT Syukur Bersaudara adalah perusahaan industri perkapalan yang bergerak di bidang pembuatan dan perbaikan kapal, barge, serta pengelolaan galangan. Berdiri pada 2002 di bawah naungan PT Bunga Teratai Group, perusahaan dipercaya oleh ratusan pelanggan di sektor maritim.',
-    'Kegiatan produksi berlangsung di galangan Jl. Olah Bebaya, Pulau Atas, Kec. Sambutan, Samarinda—melayani pembangunan kapal baru, perbaikan, docking, konversi, hingga penyesuaian armada sesuai ketentuan inspeksi maritim.',
+    'Kegiatan produksi berlangsung di galangan Jl. Olah Bebaya, Kel. Pulau Atas, Kec. Sambutan, Samarinda—melayani pembangunan kapal baru, perbaikan, docking, konversi, hingga penyesuaian armada sesuai ketentuan inspeksi maritim.',
   ],
   facts: [
     { label: 'Tahun Berdiri', value: '2002', note: 'Lebih dari dua dekade', icon: 'calendar' },
@@ -179,12 +179,12 @@ export const competencies = [
     tone: 'maroon',
     label: 'Kapasitas Fasilitas',
     en: 'Facility Capacity',
-    value: '300',
+    value: '365',
     unit: 'ft',
     points: [
       'Area airbag untuk 4 barge',
       'Slipway menampung 3–4 kapal',
-      'Ukuran barge hingga 300 kaki',
+      'Ukuran barge hingga 365 kaki',
     ],
   },
 ] as const
@@ -205,7 +205,7 @@ export const achievements = {
     rows: [
       { label: 'Kapasitas slipway', value: '3–4 kapal' },
       { label: 'Area airbag', value: '4 barge' },
-      { label: 'Ukuran barge', value: '300 ft' },
+      { label: 'Ukuran barge', value: '365 ft' },
     ],
   },
   milestones: [

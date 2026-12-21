@@ -56,7 +56,7 @@ src/
 
 Hampir semua konten ada di `src/data/content.ts`: nama perusahaan, alamat, telepon, tautan LinkedIn, visi/misi/nilai, fakta overview, timeline, layanan, kompetensi, tonggak, jaringan, mutu, dan penutup.
 
-Untuk menambah WhatsApp/email resmi nanti: tambahkan di `company`, lalu pasang tombol di `Hero`/`Closing`. Saat ini CTA utama memakai telepon `(0541) 742632` dan tautan LinkedIn karena keduanya data publik yang tersedia.
+Untuk menambah WhatsApp/email resmi nanti: tambahkan di `company`, lalu pasang tombol di `Hero`/`Closing`. Saat ini CTA utama memakai telepon `+62 811-5524-456` dan tautan LinkedIn karena keduanya data publik yang tersedia.
 
 ## Section & anchor
 
@@ -79,17 +79,17 @@ Data publik yang dipakai:
 
 - Profil LinkedIn PT Syukur Bersaudara (berdiri 2002, naungan PT Bunga Teratai Group, visi & misi, galangan Jl. Olah Bebaya, "ratusan customer").
 - Google Maps (titik lokasi resmi dari perusahaan):
-  - Kantor Pusat "PT. Syukur Bersaudara" — Jl. Mulawarman No. 10–35, Pelabuhan, Kec. Samarinda Kota, Samarinda, Kalimantan Timur 75242 (`-0.5028313, 117.1524454`).
-  - Galangan "PT Syukur Bersaudara Shipyard" — Jl. Olah Bebaya, Pulau Atas, Kec. Sambutan, Kota Samarinda, Kalimantan Timur 75251 (`-0.5552025, 117.2042087`).
+  - Kantor Pusat "PT. Syukur Bersaudara" — Jl. Mulawarman No. 23, Pelabuhan, Kec. Samarinda Kota, Samarinda, Kalimantan Timur 75242 (`-0.5028313, 117.1524454`).
+  - Galangan "PT Syukur Bersaudara Shipyard" — Jl. Olah Bebaya, Kel. Pulau Atas, Kec. Sambutan, Kota Samarinda, Kalimantan Timur 75251 (`-0.5552025, 117.2042087`).
   - Tautan Google Maps untuk kedua lokasi tersimpan di `mapsOffice` dan `mapsShipyard` pada `src/data/content.ts`.
-- Blog perusahaan `syukurbersaudara13.blogspot.com` (latar belakang, slipway 3–4 kapal, area airbag 4 barge 300 ft—publikasi 2016).
+- Blog perusahaan `syukurbersaudara13.blogspot.com` (latar belakang, slipway 3–4 kapal, area airbag 4 barge 365 ft—publikasi 2016).
 - Metronews, 3 September 2023 — keel laying Hull 73, 75, 78; produksi unit ke-78; pengawasan BKI & KSOP Samarinda; kesiapan pasar domestik & luar negeri.
-- Instagram location page — telepon `+62 541 742632`.
+- Instagram location page — telepon `+62 811-5524-456`.
 - Website lama `syukurbersaudara.com` sudah tersuspensi, jadi tidak ditautkan.
 
 Catatan sebelum go-live:
 
-- Angka fasilitas (3–4 kapal, 4 barge 300 ft) berasal dari publikasi 2016 dan diberi catatan kaki di halaman; konfirmasi ulang bila ada angka terbaru.
+- Angka fasilitas (3–4 kapal, 4 barge 365 ft) berasal dari publikasi 2016 dan diberi catatan kaki di halaman; konfirmasi ulang bila ada angka terbaru.
 - Section mutu tidak menampilkan sertifikat apa pun; panel kanan berisi "Komitmen Mutu" (BKI & KSOP) agar tidak menyesatkan.
 - Peta jaringan bersifat ilustratif dan di-zoom ke wilayah Indonesia: Samarinda sebagai hub, pasar domestik, dan kesiapan melayani pasar internasional. Panel Fokus Pasar & Mitra tampil di kanan peta pada layar lebar dan di bawah peta pada layar kecil.
 - Foto adalah ilustrasi stok; ganti dengan foto asli perusahaan bila tersedia.

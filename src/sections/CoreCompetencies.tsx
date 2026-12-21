@@ -127,7 +127,7 @@ export function CoreCompetencies() {
       </Reveal>
 
       <p className="mt-3 text-[10px] leading-relaxed text-steel-500">
-        * Data kapasitas fasilitas (slipway 3–4 kapal, area airbag 4 barge @300 ft) mengacu pada
+        * Data kapasitas fasilitas (slipway 3–4 kapal, area airbag 4 barge @365 ft) mengacu pada
         publikasi perusahaan tahun 2016 dan dapat berubah sesuai kondisi operasional.
       </p>
       </div>
