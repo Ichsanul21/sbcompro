@@ -96,9 +96,9 @@ export function CompanyOverview() {
         >
           <img
             src="/images/overview.webp"
-            alt="Ilustrasi kawasan galangan kapal dengan crane"
-            width={1300}
-            height={1944}
+            alt="Kawasan galangan kapal PT Syukur Bersaudara di Samarinda"
+            width={1600}
+            height={900}
             loading="lazy"
             decoding="async"
             className="absolute inset-0 h-full w-full object-cover object-[52%_48%]"
@@ -120,9 +120,6 @@ export function CompanyOverview() {
                 Galangan Jl. Olah Bebaya, Samarinda
               </p>
             </div>
-            <span className="hidden shrink-0 rounded-full border border-white/20 bg-white/10 px-2.5 py-1 font-mono text-[9px] tracking-wide text-white/75 uppercase backdrop-blur-sm sm:inline-flex">
-              Ilustrasi
-            </span>
           </div>
         </Reveal>
         </div>

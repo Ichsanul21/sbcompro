@@ -6,26 +6,33 @@
 - Ikon antarmuka: [Lucide](https://lucide.dev) (lisensi ISC).
 - Font: Plus Jakarta Sans (SIL Open Font License 1.1) dan JetBrains Mono (SIL Open Font License 1.1), dimuat lewat paket `@fontsource-variable`.
 
+## Foto perusahaan
+
+Foto berikut berasal dari PT Syukur Bersaudara dan sudah dikonversi ke WebP:
+
+| File lokal | Sumber |
+|---|---|
+| `hero.webp` | `hero1.jpeg` |
+| `overview.webp` | `companyoverview.JPG` |
+| `history.webp` | `companyhistory.jpg` |
+| `service-build.webp` | `pembangunan_kapal_baru.png` |
+| `service-repair.webp` | `reparasi&perawatan.jpeg` |
+| `service-docking.webp` | `docking.png` |
+| `service-conversion.webp` | `konversi_kapal.png` |
+| `achievements.webp` | `achievement.png` |
+| `closing-1.webp` | `footer1.jpg` |
+| `closing-2.webp` | `footer2.png` |
+| `closing-3.webp` | `footer3.jpeg` |
+
 ## Foto stok — Pexels License
 
-Semua foto di `public/images/` berasal dari [Pexels](https://www.pexels.com/license/) (gratis untuk penggunaan komersial, atribusi tidak diwajibkan—tetap dicantumkan di sini). Foto digunakan sebagai ilustrasi dan telah dikonversi ke WebP oleh `scripts/fetch-assets.mjs`.
+Foto latar berikut berasal dari [Pexels](https://www.pexels.com/license/) (gratis untuk penggunaan komersial, atribusi tidak diwajibkan—tetap dicantumkan di sini) dan telah dikonversi ke WebP oleh `scripts/fetch-assets.mjs`.
 
 | File lokal | Pexels ID | Fotografer | Tautan |
 |---|---|---|---|
-| `hero.webp` | 39167763 | Valentin Onu | https://www.pexels.com/photo/39167763/ |
-| `overview.webp` | 12357747 | Kseniya Buraya | https://www.pexels.com/photo/12357747/ |
-| `history.webp` | 262353 | Pixabay | https://www.pexels.com/photo/262353/ |
-| `service-build.webp` | 39483590 | Oleksiy Konstantinidi | https://www.pexels.com/photo/39483590/ |
-| `service-repair.webp` | 39996857 | Raditya Amoret | https://www.pexels.com/photo/39996857/ |
-| `service-docking.webp` | 35437550 | Giant Asparagus | https://www.pexels.com/photo/35437550/ |
-| `service-conversion.webp` | 3277769 | Alexander Bobrov | https://www.pexels.com/photo/3277769/ |
 | `business-bg.webp` | 16520011 | Efe Yagiz Soysal | https://www.pexels.com/photo/16520011/ |
 | `competencies-strip.webp` | 29690177 | Jan van der Wolf | https://www.pexels.com/photo/29690177/ |
-| `achievements.webp` | 35458829 | Louis_ Every Click | https://www.pexels.com/photo/35458829/ |
 | `quality-bg.webp` | 10726228 | SimplyArt4794 | https://www.pexels.com/photo/10726228/ |
-| `closing-1.webp` | 33354905 | Brendan Rühli | https://www.pexels.com/photo/33354905/ |
-| `closing-2.webp` | 33355696 | Wolfgang Weiser | https://www.pexels.com/photo/33355696/ |
-| `closing-3.webp` | 37479298 | Arda Kaykısız | https://www.pexels.com/photo/37479298/ |
 
 ## Peta Indonesia
 

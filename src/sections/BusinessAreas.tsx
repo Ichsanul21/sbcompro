@@ -105,7 +105,7 @@ export function BusinessAreas() {
         </div>
 
         <p className="mt-5 font-mono text-[9px] tracking-[0.12em] text-white/60 uppercase">
-          Foto ilustrasi stok · Data kapasitas mengacu pada publikasi perusahaan (2016)
+          Data kapasitas mengacu pada publikasi perusahaan (2016)
         </p>
       </div>
     </section>

@@ -11,20 +11,9 @@ await mkdir(imgDir, { recursive: true })
 await mkdir(tmpDir, { recursive: true })
 
 const photos = [
-  { name: 'hero', id: '39167763', width: 1700, quality: 78 },
-  { name: 'overview', id: '12357747', width: 1000, quality: 80 },
-  { name: 'history', id: '262353', width: 1100, quality: 80 },
-  { name: 'service-build', id: '39483590', width: 1000, quality: 82 },
-  { name: 'service-repair', id: '39996857', width: 1000, quality: 82 },
-  { name: 'service-docking', id: '35437550', width: 1000, quality: 82 },
-  { name: 'service-conversion', id: '3277769', width: 1000, quality: 82 },
   { name: 'business-bg', id: '16520011', width: 1700, quality: 76 },
   { name: 'competencies-strip', id: '29690177', width: 1700, quality: 78 },
-  { name: 'achievements', id: '35458829', width: 1100, quality: 80 },
   { name: 'quality-bg', id: '10726228', width: 1700, quality: 76 },
-  { name: 'closing-1', id: '33354905', width: 900, quality: 80 },
-  { name: 'closing-2', id: '33355696', width: 900, quality: 80 },
-  { name: 'closing-3', id: '37479298', width: 900, quality: 80 },
 ]
 
 for (const photo of photos) {

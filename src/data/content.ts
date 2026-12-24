@@ -113,7 +113,7 @@ export const services = [
       'Konstruksi kapal baru—tugboat, barge, dan kapal bantu—sesuai kebutuhan operasional armada.',
     chips: ['Tugboat', 'Barge', 'Kapal Bantu'],
     image: '/images/service-build.webp',
-    alt: 'Ilustrasi tugboat berlayar di perairan',
+    alt: 'Pekerja merakit blok konstruksi lambung kapal baru di galangan',
   },
   {
     no: '02',
@@ -124,7 +124,7 @@ export const services = [
       'Perbaikan lambung, struktur, dan pekerjaan teknis untuk menjaga armada tetap laik beroperasi.',
     chips: ['Perbaikan Lambung', 'Plat & Struktur', 'Perawatan Rutin'],
     image: '/images/service-repair.webp',
-    alt: 'Ilustrasi pekerja melakukan perbaikan dan pengelasan di galangan',
+    alt: 'Pekerja melakukan perawatan lambung kapal di galangan',
   },
   {
     no: '03',
@@ -135,7 +135,7 @@ export const services = [
       'Proses naik-turun dok untuk inspeksi dan perbaikan menyeluruh di galangan.',
     chips: ['Slipway', 'Airbag', 'Inspeksi'],
     image: '/images/service-docking.webp',
-    alt: 'Ilustrasi kapal berada di area dok untuk perawatan',
+    alt: 'Kapal berlabuh di slipway untuk pekerjaan docking di galangan',
   },
   {
     no: '04',
@@ -146,7 +146,7 @@ export const services = [
       'Penyesuaian dan modifikasi kapal maupun barge mengikuti kebutuhan operasional dan ketentuan yang berlaku.',
     chips: ['Modifikasi', 'Barge', 'Standar BKI'],
     image: '/images/service-conversion.webp',
-    alt: 'Ilustrasi kapal panjang berlayar di laut lepas',
+    alt: 'Proses konversi kapal dengan crane dan pekerja di galangan',
   },
 ] as const
 
@@ -314,8 +314,8 @@ export const closing = {
   heading: 'Thank You for Your Interest',
   tagline: 'Terima kasih atas kepercayaan dan kerja sama Anda.',
   photos: [
-    { src: '/images/closing-1.webp', alt: 'Ilustrasi tugboat berlayar saat matahari terbit' },
-    { src: '/images/closing-2.webp', alt: 'Ilustrasi tugboat bersandar di pelabuhan dengan latar crane' },
-    { src: '/images/closing-3.webp', alt: 'Ilustrasi tugboat menarik barge di laut' },
+    { src: '/images/closing-1.webp', alt: 'Kapal SYUKUR 09 di atas airbag di area galangan', width: 1200, height: 675 },
+    { src: '/images/closing-2.webp', alt: 'Pekerja melakukan pengelasan di dalam ruang konstruksi kapal', width: 1200, height: 900 },
+    { src: '/images/closing-3.webp', alt: 'Tugboat SYUKUR 78 di atas airbag saat proses docking', width: 1200, height: 900 },
   ],
 } as const

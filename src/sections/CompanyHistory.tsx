@@ -12,12 +12,12 @@ export function CompanyHistory() {
           <Reveal className="relative h-[310px] overflow-hidden rounded-[28px] bg-navy-900 md:h-[400px] md:rounded-[36px] lg:h-auto lg:min-h-[470px]">
           <img
             src="/images/history.webp"
-            alt="Ilustrasi haluan kapal dan peti kemas saat matahari terbenam"
-            width={1100}
-            height={733}
+            alt="Kapal SYUKUR 09 di atas airbag di area galangan kapal"
+            width={1400}
+            height={788}
             loading="lazy"
             decoding="async"
-            className="absolute inset-0 h-full w-full object-cover object-[46%_56%]"
+            className="absolute inset-0 h-full w-full object-cover object-[50%_55%]"
           />
           <div
             aria-hidden="true"
@@ -38,10 +38,7 @@ export function CompanyHistory() {
               Tumbuh bersama kebutuhan armada maritim Kalimantan Timur.
             </p>
           </div>
-          <span className="absolute top-5 right-5 rounded-full border border-white/20 bg-white/10 px-2.5 py-1 font-mono text-[9px] tracking-wide text-white/75 uppercase backdrop-blur-sm">
-            Ilustrasi
-          </span>
-        </Reveal>
+          </Reveal>
 
         <div className="min-w-0 lg:py-2">
           <Reveal>

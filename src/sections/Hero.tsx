@@ -124,9 +124,9 @@ export function Hero() {
             />
             <img
               src="/images/hero.webp"
-              alt="Ilustrasi tugboat berlayar di laut"
-              width={1700}
-              height={1035}
+              alt="Tugboat SYUKUR 78 berlayar di perairan"
+              width={1152}
+              height={864}
               fetchPriority="high"
               decoding="async"
               className="hero-photo-clip absolute inset-0 h-full w-full object-cover object-[56%_52%]"
@@ -142,9 +142,9 @@ export function Hero() {
             />
             <img
               src="/images/hero.webp"
-              alt="Ilustrasi tugboat berlayar di laut"
-              width={1700}
-              height={1035}
+              alt="Tugboat SYUKUR 78 berlayar di perairan"
+              width={1152}
+              height={864}
               fetchPriority="high"
               decoding="async"
               className="hero-photo-clip absolute inset-0 z-10 h-full w-full object-cover object-[55%_52%]"

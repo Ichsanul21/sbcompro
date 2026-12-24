@@ -29,9 +29,9 @@ export function Achievements() {
         <Reveal className="relative min-h-[320px] overflow-hidden rounded-[26px] bg-navy-900 lg:min-h-[470px]">
           <img
             src="/images/achievements.webp"
-            alt="Ilustrasi crane pelabuhan dan kapal saat matahari terbenam"
-            width={1300}
-            height={1733}
+            alt="Pekerja melakukan pengelasan pada konstruksi kapal di galangan"
+            width={1200}
+            height={900}
             loading="lazy"
             decoding="async"
             className="absolute inset-0 h-full w-full object-cover object-[50%_52%]"
@@ -40,9 +40,6 @@ export function Achievements() {
             aria-hidden="true"
             className="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/5 to-navy-950/15"
           />
-          <span className="absolute top-4 right-4 rounded-full border border-white/20 bg-navy-950/35 px-2.5 py-1 font-mono text-[9px] tracking-wide text-white/75 uppercase backdrop-blur-sm md:top-5 md:right-5">
-            Ilustrasi
-          </span>
           <div className="absolute inset-x-5 bottom-5 md:inset-x-6 md:bottom-6">
             <p className="font-mono text-[9px] tracking-[0.18em] text-[#ffb3b3] uppercase">
               Port &amp; Maritime Activity

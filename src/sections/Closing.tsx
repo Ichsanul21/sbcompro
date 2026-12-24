@@ -18,8 +18,8 @@ export function Closing() {
               <img
                 src={photo.src}
                 alt={photo.alt}
-                width={1100}
-                height={733}
+                width={photo.width}
+                height={photo.height}
                 loading="lazy"
                 decoding="async"
                 className={`h-full w-full object-cover ${index === 1 ? 'object-[50%_55%]' : 'object-center'}`}
@@ -161,7 +161,7 @@ export function Closing() {
           </a>
 
           <p className="max-w-md text-[10.5px] leading-relaxed text-steel-500">
-            © 2026 PT Syukur Bersaudara. Foto merupakan ilustrasi stok berlisensi.
+            © 2026 PT Syukur Bersaudara. Seluruh hak cipta dilindungi.
           </p>
 
           <a
