@@ -141,7 +141,7 @@ export function Closing() {
         </div>
 
         <div className="mt-7 flex flex-col items-center justify-between gap-4 border-t border-dashed border-steel-200 pt-5 text-center md:flex-row md:text-left">
-          <a href="#top" className="flex min-h-11 items-center gap-2.5 rounded-full" aria-label="PT Syukur Bersaudara — kembali ke atas">
+          <a href="#top" className="flex min-h-11 items-center gap-2.5 rounded-full" aria-label="PT Syukur Bersaudara - kembali ke atas">
             <img
               src="/logo-sb.png"
               alt=""

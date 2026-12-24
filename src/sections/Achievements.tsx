@@ -20,7 +20,7 @@ export function Achievements() {
 
         <Reveal>
         <p className="mt-5 max-w-[44rem] text-[13px] leading-[1.75] text-steel-500 md:text-sm">
-          Rekam jejak produksi dan kapasitas fasilitas yang tercatat hingga 2023—menjadi bekal
+          Rekam jejak produksi dan kapasitas fasilitas yang tercatat hingga 2023, menjadi bekal
           kami untuk terus melayani kebutuhan armada maritim.
         </p>
       </Reveal>

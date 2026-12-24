@@ -65,7 +65,7 @@ export const missions = [
 export const overview = {
   intro: [
     'PT Syukur Bersaudara adalah perusahaan industri perkapalan yang bergerak di bidang pembuatan dan perbaikan kapal, barge, serta pengelolaan galangan. Berdiri pada 2002 di bawah naungan PT Bunga Teratai Group, perusahaan dipercaya oleh ratusan pelanggan di sektor maritim.',
-    'Kegiatan produksi berlangsung di galangan Jl. Olah Bebaya, Kel. Pulau Atas, Kec. Sambutan, Samarinda—melayani pembangunan kapal baru, perbaikan, docking, konversi, hingga penyesuaian armada sesuai ketentuan inspeksi maritim.',
+    'Kegiatan produksi berlangsung di galangan Jl. Olah Bebaya, Kel. Pulau Atas, Kec. Sambutan, Samarinda, melayani pembangunan kapal baru, perbaikan, docking, konversi, hingga penyesuaian armada sesuai ketentuan inspeksi maritim.',
   ],
   facts: [
     { label: 'Tahun Berdiri', value: '2002', note: 'Lebih dari dua dekade', icon: 'calendar' },
@@ -110,7 +110,7 @@ export const services = [
     title: 'Pembangunan Kapal Baru',
     en: 'New Building',
     description:
-      'Konstruksi kapal baru—tugboat, barge, dan kapal bantu—sesuai kebutuhan operasional armada.',
+      'Konstruksi kapal baru (tugboat, barge, dan kapal bantu) sesuai kebutuhan operasional armada.',
     chips: ['Tugboat', 'Barge', 'Kapal Bantu'],
     image: '/images/service-build.webp',
     alt: 'Pekerja merakit blok konstruksi lambung kapal baru di galangan',

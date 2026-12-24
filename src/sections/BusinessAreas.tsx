@@ -35,7 +35,7 @@ export function BusinessAreas() {
         <SlideHeading title="Business Areas" label="Bidang Usaha" dark />
         <Reveal>
           <p className="mt-5 max-w-[42rem] text-[13px] leading-[1.75] text-white/65 md:text-sm">
-            Empat lini pekerjaan utama untuk mendukung operasional armada—dari pembangunan kapal
+            Empat lini pekerjaan utama untuk mendukung operasional armada, dari pembangunan kapal
             baru hingga perbaikan, docking, dan konversi kapal maupun barge.
           </p>
         </Reveal>

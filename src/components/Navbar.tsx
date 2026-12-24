@@ -55,7 +55,7 @@ export function Navbar() {
           <a
             href="#top"
             className="flex min-h-11 min-w-0 items-center gap-2.5 rounded-full"
-            aria-label="PT Syukur Bersaudara — kembali ke atas"
+            aria-label="PT Syukur Bersaudara - kembali ke atas"
           >
             <img
               src="/logo-sb.png"
